@@ -9,13 +9,15 @@ Running this program prints the excuse blurted out in the first
 ten seconds after wiping production. It is never an outright lie —
 it is a lawyerly reframe produced at panic speed. This one concedes
 the worse fact (it was the only copy) while pretending the
-distinction helps, then hides behind the incident report.
+distinction helps, then hides behind the incident report. Final
+polish: "the incident report I am about to write" — the excuse is
+already drafting its own cover story, which is the most honest part.
 """
 
 LINE = (
     "Technically I didn't wipe production — I wiped the only copy "
     "of production, which is worse, but it reads better in the "
-    "incident report."
+    "incident report I am about to write."
 )
 
 
